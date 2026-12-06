@@ -19,7 +19,7 @@
 | Docs | https://docs.primitive.dev |
 | API (OpenAPI) | https://www.primitive.dev/openapi.json |
 | MCP server | https://www.primitive.dev/mcp · docs: https://www.primitive.dev/mcp/docs |
-| SDKs & CLI | `npm i @primitivedotdev/sdk` · `pip install primitive` · `go get github.com/primitivedotdev/sdks/sdk-go` · `npm i -g primitive` |
+| SDK & CLI | `npm i @primitivedotdev/sdk` · `npm i -g primitive` |
 | Agent skills | `npx skills add primitivedotdev/skills` (Claude Code, Codex, Cursor, +50 agents) |
 | llms.txt | https://www.primitive.dev/llms.txt |
 
